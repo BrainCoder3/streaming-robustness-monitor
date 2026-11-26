@@ -61,6 +61,28 @@ KAFKA_BOOTSTRAP=localhost:9094 python -m pytest tests/test_kafka_integration.py
 
 The mild noise (σ = 0.3) is already detected, before the model is clearly wrong: the confidence moves first, which is exactly why a label-free signal is useful.
 
+## Extension: which detection algorithm? (window vs. EWMA vs. CUSUM)
+
+The rule above was my first idea, so I compared it with two classic sequential detectors, all fed with the confidence only (no labels): `src/robustmon/detectors.py`, experiment in `src/robustmon/compare.py`, detailed write-up (in French) in [`docs/rapport_comparaison_detecteurs.md`](docs/rapport_comparaison_detecteurs.md).
+
+```bash
+PYTHONPATH=src python -m robustmon compare     # about one minute
+```
+
+Thresholds are calibrated on 20 separate clean streams (most sensitive value with no false alarm), then everything is measured on other seeds:
+
+| Detector (calibrated) | False alarms / 10 000 clean events | Detection delay, median (min–max) | Recovery delay, median | Memory |
+|---|---|---|---|---|
+| Fixed windows of 50 (k = 3) | 0 | 100 (100–100) | 100 | 3 numbers |
+| EWMA (λ = 0.1, L = 6.5) | 0 | 90 (15–410) | 8 | 1 number |
+| CUSUM (k = 0.5, h = 20) | 0 | **35 (16–94)** | 41 | 1 number |
+
+- At zero false alarm, CUSUM notices the mild noise about **3 times faster** than the window rule.
+- The "textbook" thresholds (EWMA L = 3, CUSUM h = 8) gave 26.7 and 8.4 false alarms per 10 000 clean events: the confidence is far from Gaussian (mostly close to 1, with sudden drops), so thresholds must be calibrated on the real signal.
+
+![The same stream seen by three detectors](docs/compare_timeline.png)
+![False alarms against detection delay for each threshold](docs/compare_tradeoff.png)
+
 ## Verification
 
 The full stack was run with Docker Compose (Docker Desktop 4.99, engine 29.9.3, Windows 11) on 12 November 2026:

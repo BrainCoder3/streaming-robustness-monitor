@@ -5,6 +5,7 @@
     python -m robustmon produce    Kafka: stream degraded images to the `inputs` topic
     python -m robustmon infer      Kafka: read `inputs`, write `predictions`
     python -m robustmon monitor    Kafka: read `predictions`, write `alerts`
+    python -m robustmon compare    compare three label-free detectors (window, EWMA, CUSUM)
 """
 
 import argparse
@@ -14,7 +15,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import model
+from . import compare, model
 from .bus import InMemoryBus, connect_with_retry
 from .config import Settings
 from .monitor import DriftMonitor, compute_baseline
@@ -147,7 +148,7 @@ def cmd_monitor(settings: Settings) -> None:
 
 def main(argv=None) -> None:
     parser = argparse.ArgumentParser(prog="robustmon", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("command", choices=["train", "demo", "produce", "infer", "monitor"])
+    parser.add_argument("command", choices=["train", "demo", "produce", "infer", "monitor", "compare"])
     parser.add_argument("--out", default="docs", help="output folder for the demo (default: docs)")
     args = parser.parse_args(argv)
     settings = Settings()
@@ -157,6 +158,7 @@ def main(argv=None) -> None:
         "produce": lambda: cmd_produce(settings),
         "infer": lambda: cmd_infer(settings),
         "monitor": lambda: cmd_monitor(settings),
+        "compare": lambda: compare.main(args.out, settings.seed),
     }[args.command]()
 
 

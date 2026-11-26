@@ -1,0 +1,659 @@
+{
+  "reference": {
+    "mean": 0.893264845589887,
+    "std": 0.14020457711091697
+  },
+  "seeds": 20,
+  "calibration_seeds": 20,
+  "textbook": [
+    {
+      "detector": "window",
+      "params": {
+        "window": 50,
+        "k": 3.0,
+        "consecutive": 2
+      },
+      "false_alarms_per_10k": 0.0,
+      "runs_with_false_alarm": 0,
+      "detection_delay_median": 100.0,
+      "detection_delay_mean": 100.0,
+      "detection_delay_range": [
+        100,
+        100
+      ],
+      "missed_detections": 0,
+      "recovery_delay_median": 100.0,
+      "setting": "textbook",
+      "us_per_event": 3.7871200001973193,
+      "memory_numbers": 3
+    },
+    {
+      "detector": "ewma",
+      "params": {
+        "lam": 0.1,
+        "L": 3.0
+      },
+      "false_alarms_per_10k": 26.7,
+      "runs_with_false_alarm": 20,
+      "detection_delay_median": 8.5,
+      "detection_delay_mean": 10.0,
+      "detection_delay_range": [
+        2,
+        31
+      ],
+      "missed_detections": 0,
+      "recovery_delay_median": 16.5,
+      "setting": "textbook",
+      "us_per_event": 1.456270000198856,
+      "memory_numbers": 1
+    },
+    {
+      "detector": "cusum",
+      "params": {
+        "k_ref": 0.5,
+        "h": 8.0
+      },
+      "false_alarms_per_10k": 8.35,
+      "runs_with_false_alarm": 20,
+      "detection_delay_median": 14.0,
+      "detection_delay_mean": 16.6,
+      "detection_delay_range": [
+        3,
+        49
+      ],
+      "missed_detections": 0,
+      "recovery_delay_median": 12.0,
+      "setting": "textbook",
+      "us_per_event": 1.9466699999611592,
+      "memory_numbers": 1
+    }
+  ],
+  "table": [
+    {
+      "detector": "window",
+      "params": {
+        "window": 50,
+        "k": 3.0,
+        "consecutive": 2
+      },
+      "false_alarms_per_10k": 0.0,
+      "runs_with_false_alarm": 0,
+      "detection_delay_median": 100.0,
+      "detection_delay_mean": 100.0,
+      "detection_delay_range": [
+        100,
+        100
+      ],
+      "missed_detections": 0,
+      "recovery_delay_median": 100.0,
+      "setting": "calibrated",
+      "us_per_event": 1.4592799998354167,
+      "memory_numbers": 3
+    },
+    {
+      "detector": "ewma",
+      "params": {
+        "lam": 0.1,
+        "L": 6.5
+      },
+      "false_alarms_per_10k": 0.0,
+      "runs_with_false_alarm": 0,
+      "detection_delay_median": 90.0,
+      "detection_delay_mean": 109.0,
+      "detection_delay_range": [
+        15,
+        410
+      ],
+      "missed_detections": 0,
+      "recovery_delay_median": 8.0,
+      "setting": "calibrated",
+      "us_per_event": 2.364339999985532,
+      "memory_numbers": 1
+    },
+    {
+      "detector": "cusum",
+      "params": {
+        "k_ref": 0.5,
+        "h": 20.0
+      },
+      "false_alarms_per_10k": 0.0,
+      "runs_with_false_alarm": 0,
+      "detection_delay_median": 35.0,
+      "detection_delay_mean": 43.8,
+      "detection_delay_range": [
+        16,
+        94
+      ],
+      "missed_detections": 0,
+      "recovery_delay_median": 41.0,
+      "setting": "calibrated",
+      "us_per_event": 2.913069999704021,
+      "memory_numbers": 1
+    }
+  ],
+  "curves": {
+    "window": [
+      {
+        "detector": "window",
+        "params": {
+          "window": 50,
+          "k": 1.0,
+          "consecutive": 2
+        },
+        "false_alarms_per_10k": 5.3,
+        "runs_with_false_alarm": 20,
+        "detection_delay_median": 100.0,
+        "detection_delay_mean": 92.10526315789474,
+        "detection_delay_range": [
+          50,
+          100
+        ],
+        "missed_detections": 1,
+        "recovery_delay_median": 100.0
+      },
+      {
+        "detector": "window",
+        "params": {
+          "window": 50,
+          "k": 1.5,
+          "consecutive": 2
+        },
+        "false_alarms_per_10k": 1.95,
+        "runs_with_false_alarm": 18,
+        "detection_delay_median": 100.0,
+        "detection_delay_mean": 100.0,
+        "detection_delay_range": [
+          100,
+          100
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 100.0
+      },
+      {
+        "detector": "window",
+        "params": {
+          "window": 50,
+          "k": 2.0,
+          "consecutive": 2
+        },
+        "false_alarms_per_10k": 0.15,
+        "runs_with_false_alarm": 3,
+        "detection_delay_median": 100.0,
+        "detection_delay_mean": 100.0,
+        "detection_delay_range": [
+          100,
+          100
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 100.0
+      },
+      {
+        "detector": "window",
+        "params": {
+          "window": 50,
+          "k": 2.5,
+          "consecutive": 2
+        },
+        "false_alarms_per_10k": 0.0,
+        "runs_with_false_alarm": 0,
+        "detection_delay_median": 100.0,
+        "detection_delay_mean": 100.0,
+        "detection_delay_range": [
+          100,
+          100
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 100.0
+      },
+      {
+        "detector": "window",
+        "params": {
+          "window": 50,
+          "k": 3.0,
+          "consecutive": 2
+        },
+        "false_alarms_per_10k": 0.0,
+        "runs_with_false_alarm": 0,
+        "detection_delay_median": 100.0,
+        "detection_delay_mean": 100.0,
+        "detection_delay_range": [
+          100,
+          100
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 100.0
+      },
+      {
+        "detector": "window",
+        "params": {
+          "window": 50,
+          "k": 3.5,
+          "consecutive": 2
+        },
+        "false_alarms_per_10k": 0.0,
+        "runs_with_false_alarm": 0,
+        "detection_delay_median": 100.0,
+        "detection_delay_mean": 100.0,
+        "detection_delay_range": [
+          100,
+          100
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 100.0
+      },
+      {
+        "detector": "window",
+        "params": {
+          "window": 50,
+          "k": 4.0,
+          "consecutive": 2
+        },
+        "false_alarms_per_10k": 0.0,
+        "runs_with_false_alarm": 0,
+        "detection_delay_median": 100.0,
+        "detection_delay_mean": 100.0,
+        "detection_delay_range": [
+          100,
+          100
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 100.0
+      }
+    ],
+    "ewma": [
+      {
+        "detector": "ewma",
+        "params": {
+          "lam": 0.1,
+          "L": 1.5
+        },
+        "false_alarms_per_10k": 198.8,
+        "runs_with_false_alarm": 20,
+        "detection_delay_median": 3.0,
+        "detection_delay_mean": 67.9,
+        "detection_delay_range": [
+          1,
+          874
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 21.5
+      },
+      {
+        "detector": "ewma",
+        "params": {
+          "lam": 0.1,
+          "L": 2.0
+        },
+        "false_alarms_per_10k": 113.1,
+        "runs_with_false_alarm": 20,
+        "detection_delay_median": 4.0,
+        "detection_delay_mean": 4.55,
+        "detection_delay_range": [
+          1,
+          14
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 19.5
+      },
+      {
+        "detector": "ewma",
+        "params": {
+          "lam": 0.1,
+          "L": 2.5
+        },
+        "false_alarms_per_10k": 58.35,
+        "runs_with_false_alarm": 20,
+        "detection_delay_median": 7.0,
+        "detection_delay_mean": 6.85,
+        "detection_delay_range": [
+          2,
+          16
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 18.5
+      },
+      {
+        "detector": "ewma",
+        "params": {
+          "lam": 0.1,
+          "L": 3.0
+        },
+        "false_alarms_per_10k": 26.7,
+        "runs_with_false_alarm": 20,
+        "detection_delay_median": 8.5,
+        "detection_delay_mean": 10.0,
+        "detection_delay_range": [
+          2,
+          31
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 16.5
+      },
+      {
+        "detector": "ewma",
+        "params": {
+          "lam": 0.1,
+          "L": 3.5
+        },
+        "false_alarms_per_10k": 10.95,
+        "runs_with_false_alarm": 20,
+        "detection_delay_median": 13.0,
+        "detection_delay_mean": 15.75,
+        "detection_delay_range": [
+          3,
+          39
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 16.0
+      },
+      {
+        "detector": "ewma",
+        "params": {
+          "lam": 0.1,
+          "L": 4.0
+        },
+        "false_alarms_per_10k": 4.05,
+        "runs_with_false_alarm": 20,
+        "detection_delay_median": 18.5,
+        "detection_delay_mean": 20.6,
+        "detection_delay_range": [
+          6,
+          49
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 15.5
+      },
+      {
+        "detector": "ewma",
+        "params": {
+          "lam": 0.1,
+          "L": 4.5
+        },
+        "false_alarms_per_10k": 1.15,
+        "runs_with_false_alarm": 15,
+        "detection_delay_median": 22.0,
+        "detection_delay_mean": 25.4,
+        "detection_delay_range": [
+          9,
+          63
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 12.0
+      },
+      {
+        "detector": "ewma",
+        "params": {
+          "lam": 0.1,
+          "L": 5.0
+        },
+        "false_alarms_per_10k": 0.35,
+        "runs_with_false_alarm": 5,
+        "detection_delay_median": 26.0,
+        "detection_delay_mean": 35.45,
+        "detection_delay_range": [
+          11,
+          108
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 10.0
+      },
+      {
+        "detector": "ewma",
+        "params": {
+          "lam": 0.1,
+          "L": 5.5
+        },
+        "false_alarms_per_10k": 0.1,
+        "runs_with_false_alarm": 2,
+        "detection_delay_median": 30.0,
+        "detection_delay_mean": 51.55,
+        "detection_delay_range": [
+          11,
+          150
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 9.0
+      },
+      {
+        "detector": "ewma",
+        "params": {
+          "lam": 0.1,
+          "L": 6.0
+        },
+        "false_alarms_per_10k": 0.0,
+        "runs_with_false_alarm": 0,
+        "detection_delay_median": 35.5,
+        "detection_delay_mean": 71.2,
+        "detection_delay_range": [
+          13,
+          410
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 9.0
+      },
+      {
+        "detector": "ewma",
+        "params": {
+          "lam": 0.1,
+          "L": 6.5
+        },
+        "false_alarms_per_10k": 0.0,
+        "runs_with_false_alarm": 0,
+        "detection_delay_median": 90.0,
+        "detection_delay_mean": 109.0,
+        "detection_delay_range": [
+          15,
+          410
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 8.0
+      },
+      {
+        "detector": "ewma",
+        "params": {
+          "lam": 0.1,
+          "L": 7.0
+        },
+        "false_alarms_per_10k": 0.0,
+        "runs_with_false_alarm": 0,
+        "detection_delay_median": 185.0,
+        "detection_delay_mean": 204.9,
+        "detection_delay_range": [
+          16,
+          424
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 8.0
+      }
+    ],
+    "cusum": [
+      {
+        "detector": "cusum",
+        "params": {
+          "k_ref": 0.5,
+          "h": 2.0
+        },
+        "false_alarms_per_10k": 446.6,
+        "runs_with_false_alarm": 20,
+        "detection_delay_median": 4.0,
+        "detection_delay_mean": 6.0,
+        "detection_delay_range": [
+          1,
+          33
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 3.5
+      },
+      {
+        "detector": "cusum",
+        "params": {
+          "k_ref": 0.5,
+          "h": 3.0
+        },
+        "false_alarms_per_10k": 207.05,
+        "runs_with_false_alarm": 20,
+        "detection_delay_median": 4.0,
+        "detection_delay_mean": 9.2,
+        "detection_delay_range": [
+          1,
+          54
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 5.0
+      },
+      {
+        "detector": "cusum",
+        "params": {
+          "k_ref": 0.5,
+          "h": 4.0
+        },
+        "false_alarms_per_10k": 102.85,
+        "runs_with_false_alarm": 20,
+        "detection_delay_median": 4.5,
+        "detection_delay_mean": 7.7,
+        "detection_delay_range": [
+          1,
+          38
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 6.5
+      },
+      {
+        "detector": "cusum",
+        "params": {
+          "k_ref": 0.5,
+          "h": 6.0
+        },
+        "false_alarms_per_10k": 29.55,
+        "runs_with_false_alarm": 20,
+        "detection_delay_median": 7.5,
+        "detection_delay_mean": 9.1,
+        "detection_delay_range": [
+          2,
+          31
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 9.0
+      },
+      {
+        "detector": "cusum",
+        "params": {
+          "k_ref": 0.5,
+          "h": 8.0
+        },
+        "false_alarms_per_10k": 8.35,
+        "runs_with_false_alarm": 20,
+        "detection_delay_median": 14.0,
+        "detection_delay_mean": 16.6,
+        "detection_delay_range": [
+          3,
+          49
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 12.0
+      },
+      {
+        "detector": "cusum",
+        "params": {
+          "k_ref": 0.5,
+          "h": 10.0
+        },
+        "false_alarms_per_10k": 2.05,
+        "runs_with_false_alarm": 18,
+        "detection_delay_median": 18.5,
+        "detection_delay_mean": 21.65,
+        "detection_delay_range": [
+          10,
+          50
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 21.0
+      },
+      {
+        "detector": "cusum",
+        "params": {
+          "k_ref": 0.5,
+          "h": 12.0
+        },
+        "false_alarms_per_10k": 0.35,
+        "runs_with_false_alarm": 7,
+        "detection_delay_median": 22.0,
+        "detection_delay_mean": 26.75,
+        "detection_delay_range": [
+          11,
+          69
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 27.5
+      },
+      {
+        "detector": "cusum",
+        "params": {
+          "k_ref": 0.5,
+          "h": 14.0
+        },
+        "false_alarms_per_10k": 0.05,
+        "runs_with_false_alarm": 1,
+        "detection_delay_median": 24.5,
+        "detection_delay_mean": 31.1,
+        "detection_delay_range": [
+          13,
+          73
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 29.5
+      },
+      {
+        "detector": "cusum",
+        "params": {
+          "k_ref": 0.5,
+          "h": 16.0
+        },
+        "false_alarms_per_10k": 0.0,
+        "runs_with_false_alarm": 0,
+        "detection_delay_median": 28.5,
+        "detection_delay_mean": 35.05,
+        "detection_delay_range": [
+          15,
+          75
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 34.5
+      },
+      {
+        "detector": "cusum",
+        "params": {
+          "k_ref": 0.5,
+          "h": 20.0
+        },
+        "false_alarms_per_10k": 0.0,
+        "runs_with_false_alarm": 0,
+        "detection_delay_median": 35.0,
+        "detection_delay_mean": 43.8,
+        "detection_delay_range": [
+          16,
+          94
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 41.0
+      },
+      {
+        "detector": "cusum",
+        "params": {
+          "k_ref": 0.5,
+          "h": 24.0
+        },
+        "false_alarms_per_10k": 0.0,
+        "runs_with_false_alarm": 0,
+        "detection_delay_median": 43.5,
+        "detection_delay_mean": 55.15,
+        "detection_delay_range": [
+          23,
+          103
+        ],
+        "missed_detections": 0,
+        "recovery_delay_median": 46.0
+      }
+    ]
+  }
+}
